@@ -105,3 +105,30 @@ Insert range:           35 - 488
 25th percentile:        347
 10th percentile:        293
 ```
+second Sample A:
+```shell
+BBMerge version 8.0
+Revised arguments: [in=2745_A_run424_TGGTGTCA_S10_L002_R1_001.fastq.gz, in2=2745_A_run424_TGGTGTCA_S10_L002_R2_001.fastq.gz, out=2745_A_run424_TGGTGTCA_S10_L002_merged_q21_o16.fastq.gz, qtrim=r, trimq=21, minlength=230, useoverlap=t, merge=t, minoverlap=16]
+
+Writing mergable reads merged.
+Started output threads.
+Finished reading
+Total time: 71.595 seconds.
+
+Pairs:                  18971802
+Joined:                 3012478         15.879%
+Ambiguous:              9920318         52.290%
+No Solution:            240             0.001%
+Too Short:              0               0.000%
+
+Avg Insert:             388.8
+Standard Deviation:     63.2
+Mode:                   432
+
+Insert range:           35 - 488
+90th percentile:        462
+75th percentile:        439
+50th percentile:        401
+25th percentile:        348
+10th percentile:        294
+```
