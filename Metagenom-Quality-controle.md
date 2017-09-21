@@ -1,12 +1,12 @@
 # quality trimming and Merging with bbtools
 
-``
+``shell
 bbmerge.sh in=2745_A_run424_TGGTGTCA_S10_L001_R1_001.fastq.gz in2=2745_A_run424_TGGTGTCA_S10_L001_R2_001.fastq.gz out=2745_A_run424_TGGTGTCA_S10_L001_merged_q21_o16.fastq.gz qtrim=r trimq=21 minlength=230 useoverlap=t merge=t minoverlap=16 strict=r
 ``
 
 output:
 
-``
+``shell
 Total time: 79.428 seconds.
 
 Pairs:                  19626411
