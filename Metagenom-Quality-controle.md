@@ -26,3 +26,55 @@ Insert range:           35 - 488
 25th percentile:        347
 10th percentile:        293
 ```
+try to alter parameters:
+```shell
+BBMerge version 8.0
+Revised arguments: [in=2745_A_run424_TGGTGTCA_S10_L001_R1_001.fastq.gz, in2=2745_A_run424_TGGTGTCA_S10_L001_R2_001.fastq.gz, out=2745_A_run424_TGGTGTCA_S10_L001_merged_q21_o10.fastq.gz, qtrim=r, trimq=21, minlength=230, useoverlap=t, merge=t, minoverlap=10]
+
+Writing mergable reads merged.
+Started output threads.
+Finished reading
+Total time: 71.180 seconds.
+
+Pairs:                  19626411
+Joined:                 3126957         15.932%
+Ambiguous:              9996271         50.933%
+No Solution:            164             0.001%
+Too Short:              0               0.000%
+
+Avg Insert:             390.3
+Standard Deviation:     63.7
+Mode:                   438
+
+Insert range:           35 - 493
+90th percentile:        464
+75th percentile:        441
+50th percentile:        403
+25th percentile:        349
+10th percentile:        295
+
+BBMerge version 8.0
+Revised arguments: [in=2745_A_run424_TGGTGTCA_S10_L001_R1_001.fastq.gz, in2=2745_A_run424_TGGTGTCA_S10_L001_R2_001.fastq.gz, out=2745_A_run424_TGGTGTCA_S10_L001_merged_q25_o16.fastq.gz, qtrim=r, trimq=25, minlength=230, useoverlap=t, merge=t, minoverlap=16]
+
+Writing mergable reads merged.
+Started output threads.
+Finished reading
+Total time: 71.759 seconds.
+
+Pairs:                  19626411
+Joined:                 2309020         11.765%
+Ambiguous:              7954556         40.530%
+No Solution:            25              0.000%
+Too Short:              0               0.000%
+
+Avg Insert:             380.0
+Standard Deviation:     61.3
+Mode:                   426
+
+Insert range:           35 - 488
+90th percentile:        452
+75th percentile:        428
+50th percentile:        391
+25th percentile:        339
+10th percentile:        288
+```
