@@ -30,3 +30,8 @@ cheking assembly with QUAST:
 ```shell
  /home/smiksch/Sebastian/tools/quast-4.5/quast.py final_contigs.fasta
 ```
+some other options for using merged reads differently
+
+```shell
+spades.py -k 21,33,55,77 -s 2745_A_run424_TGGTGTCA_S10_L001_merged_q21_o16.fastq.gz -t 25 -m 500 --only-assembler -o spades_output_merged_s_onlyassembly/
+```
