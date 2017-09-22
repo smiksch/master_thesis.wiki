@@ -35,3 +35,9 @@ some other options for using merged reads differently
 ```shell
 spades.py -k 21,33,55,77 -s 2745_A_run424_TGGTGTCA_S10_L001_merged_q21_o16.fastq.gz -t 25 -m 500 --only-assembler -o spades_output_merged_s_onlyassembly/
 ```
+
+try with megahit:
+```shell
+megahit --k-list 21,49,77 -m 0.25 -t 30 -r ./2745_A_run424_TGGTGTCA_S10_L001_merged_q21_o16.fastq.gz -o megahit_merged
+```
+check with QUAST
