@@ -22,3 +22,11 @@ assemble and error correction with paired end input
 
 ```shell
 ```
+
+## 22.09.2017
+
+cheking assembly with QUAST:
+
+```shell
+ /home/smiksch/Sebastian/tools/quast-4.5/quast.py final_contigs.fasta
+```
