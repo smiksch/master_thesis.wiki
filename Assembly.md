@@ -69,5 +69,24 @@ terminate called after throwing an instance of 'std::logic_error'
 Aborted
 ```
 --> not readabel files -> maybe no .gz?
+yes it need to be unziped
 
+Try for nice k-mer sice 
+
+```shell 
+/bioinf/software/idba/idba-1.1.1/bin/idba_ud --mink 21 --maxk 187 --step 10 --seed_kmer 55 --min_contig 500 --num_threads 50 -l 2745_A_run424_TGGTGTCA_S10_L001_R1_2_interleaved.fasta -o test_idba_ud_inter_187
+```
+
+resulting in good contigs:
+
+```shell 
+kmer 187
+kmers 51601466 51545416
+merge bubble 1
+contigs: 55065 n50: 1066 max: 22664 mean: 1111 total length: 61229896 n80: 794
+terminate called after throwing an instance of 'std::logic_error'
+  what():  SequenceReader::SequenceReader() istream is invalid
+Aborted
+```
+looks like promesing assembler!!!!!!!!
 
