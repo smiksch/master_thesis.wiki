@@ -1,4 +1,3 @@
-# SPAdes
 ## 21.09.2017
 
 trying different SPAdes options: 
