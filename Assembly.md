@@ -41,3 +41,33 @@ try with megahit:
 megahit --k-list 21,49,77 -m 0.25 -t 30 -r ./2745_A_run424_TGGTGTCA_S10_L001_merged_q21_o16.fastq.gz -o megahit_merged
 ```
 check with QUAST
+
+## 26.09.17
+megahit with non merged reads:
+
+```shell
+/home/smiksch/Sebastian/tools/megahit/megahit --k-min 21 --k-max 127 --k-step 10 -m 0.4 -t 40 --min-contig-len 500 -1 2745_A_run424_TGGTGTCA_S10_L001_R1_001_q21.fastq.gz -2 2745_A_run424_TGGTGTCA_S10_L001_R2_001_q21.fastq.gz -o megahit_R1_R2
+```
+output(best so far):
+```shell
+[STAT] 759487 contigs, total 632622984 bp, min 500 bp, max 37864 bp, avg 833 bp, N50 802 bp
+--- [Mon Sep 25 20:40:42 2017] ALL DONE. Time elapsed: 20578.823645 seconds ---
+```
+
+IDBA-UD:
+assembler used often for sediments
+
+```shell
+ /bioinf/software/idba/idba-1.1.1/bin/idba_ud --mink 21 --maxk 127 --step 10 --seed_kmer 55 --min_contig 500 --num_threads 50 -l 2745_A_run424_TGGTGTCA_S10_L001_R1_2_interleaved.fasta.gz -o test_idba_ud_merged
+```
+Problem!!!!! no k-mers produced-> leding to stop of program
+
+Error:
+```shell
+terminate called after throwing an instance of 'std::logic_error'
+  what():  SequenceReader::SequenceReader() istream is invalid
+Aborted
+```
+--> not readabel files -> maybe no .gz?
+
+
