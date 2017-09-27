@@ -94,3 +94,9 @@ still trying MEGAHIT for comparrison:
 ```shell
  /home/smiksch/Sebastian/tools/megahit/megahit --k-min 77 --k-max 187 --k-step 10 -m 0.4 -t 40 --min-contig-len 500 -1 2745_A_run424_TGGTGTCA_S10_L001_R1_001_q21.fastq.gz -2 2745_A_run424_TGGTGTCA_S10_L001_R2_001_q21.fastq.gz -o megahit_R1_R2_187
 ```
+
+merged single read megahit:
+```shell
+ch@bigmem-3:
+$ -> /home/smiksch/Sebastian/tools/megahit/megahit --k-min 71 --k-max 187 --k-step 10 -m 0.4 -t 50 --min-contig-len 500 -r 2745_A_run424_TGGTGTCA_S10_L001_merged_q21_o16.fastq.gz -o megahit_merge
+```
