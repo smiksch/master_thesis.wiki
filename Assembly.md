@@ -100,3 +100,7 @@ merged single read megahit:
 ch@bigmem-3:
 $ -> /home/smiksch/Sebastian/tools/megahit/megahit --k-min 71 --k-max 187 --k-step 10 -m 0.4 -t 50 --min-contig-len 500 -r 2745_A_run424_TGGTGTCA_S10_L001_merged_q21_o16.fastq.gz -o megahit_merge
 ```
+merged test for idba_ud:
+```shell
+/bioinf/software/idba/idba-1.1.1/bin/idba_ud --mink 71 --maxk 187 --step 10 --seed_kmer 55 --min_contig 500 --num_threads 50 -l 2745_A_run424_TGGTGTCA_S10_L001_merged_q21_o16.fasta -o test_idba_ud_merged_187
+```
