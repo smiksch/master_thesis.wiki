@@ -97,7 +97,6 @@ still trying MEGAHIT for comparrison:
 
 merged single read megahit:
 ```shell
-ch@bigmem-3:
 $ -> /home/smiksch/Sebastian/tools/megahit/megahit --k-min 71 --k-max 187 --k-step 10 -m 0.4 -t 50 --min-contig-len 500 -r 2745_A_run424_TGGTGTCA_S10_L001_merged_q21_o16.fastq.gz -o megahit_merge
 ```
 merged test for idba_ud:
