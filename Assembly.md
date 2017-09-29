@@ -103,3 +103,8 @@ merged test for idba_ud:
 ```shell
 /bioinf/software/idba/idba-1.1.1/bin/idba_ud --mink 71 --maxk 187 --step 10 --seed_kmer 55 --min_contig 500 --num_threads 50 -l 2745_A_run424_TGGTGTCA_S10_L001_merged_q21_o16.fasta -o test_idba_ud_merged_187
 ```
+
+# For real Data aplication:
+```shell
+/bioinf/software/idba/idba-1.1.1/bin/idba_ud --mink 21 --maxk 187 --step 10 --seed_kmer 55 --min_contig 500 --num_threads 30 -l for_assembly/2745_A_run424_TGGTGTCA_S10_L001_L002_R1_2_interleaved.fasta -o assembly_out/idba_ud_out_A/
+```
