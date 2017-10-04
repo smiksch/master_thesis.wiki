@@ -371,6 +371,29 @@ Time:                           28.937 seconds.
 Reads Processed:      15185k    524.78k reads/sec
 Bases Processed:       3801m    131.38m bases/sec
 _________________________________
+
+/bioinf/software/bbmap/bbmap-35.14/bbduk.sh qtrim=r trimq=21 minlength=230 interleaved=t in=2745_D_run428_CTCAGGCG_S8_L002_R1_001.fastq.gz in2=2745_D_run428_CTCAGGCG_S8_L002_R2_001.fastq.gz out=2745_D_run428_CTCAGGCG_S8_L002_R1_2_interleaved.fasta
+java -Djava.library.path=/bioinf/software/bbmap/bbmap-35.14/jni/ -ea -Xmx444304m -Xms444304m -cp /bioinf/software/bbmap/bbmap-35.14/current/ jgi.BBDukF qtrim=r trimq=21 minlength=230 interleaved=t in=2745_D_run428_CTCAGGCG_S8_L002_R1_001.fastq.gz in2=2745_D_run428_CTCAGGCG_S8_L002_R2_001.fastq.gz out=2745_D_run428_CTCAGGCG_S8_L002_R1_2_interleaved.fasta
+Executing jgi.BBDukF [qtrim=r, trimq=21, minlength=230, interleaved=t, in=2745_D_run428_CTCAGGCG_S8_L002_R1_001.fastq.gz, in2=2745_D_run428_CTCAGGCG_S8_L002_R2_001.fastq.gz, out=2745_D_run428_CTCAGGCG_S8_L002_R1_2_interleaved.fasta]
+
+BBDuk version 35.14
+Set INTERLEAVED to true
+Reset INTERLEAVED to false because paired input files were specified.
+Initial:
+Memory: max=446474m, free=430168m, used=16306m
+
+Input is being processed as paired
+Started output streams: 0.129 seconds.
+Processing time:                28.685 seconds.
+
+Input:                          15375278 reads          3849277058 bases.
+QTrimmed:                       10977020 reads (71.39%)         1891459796 bases (49.14%)
+Result:                         7887372 reads (51.30%)  1957817262 bases (50.86%)
+
+Time:                           28.825 seconds.
+Reads Processed:      15375k    533.40k reads/sec
+Bases Processed:       3849m    133.54m bases/sec
+_________________________________
 ```
 
 
