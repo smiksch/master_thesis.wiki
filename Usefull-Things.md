@@ -9,6 +9,7 @@ If you encounter a problem with the very old version of gcc and related software
 
 first download the gcc version you like (advice: the newes might not be the best):
  https://github.com/gcc-mirror/gcc/releases
+ https://ftp.gnu.org/gnu/gcc/
 
 use to unpack in your /home/user:
 ```shell
