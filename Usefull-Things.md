@@ -22,6 +22,128 @@ ssh-copy-id -i ~/.ssh/id_rsa.pub sunray-2
 ssh sunray-1
 ```
 
+# Get Linuxbrew: 
+
+installing software on linux server:
+
+```shell
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Linuxbrew/install/master/install)"
+PATH="$HOME/.linuxbrew/bin:$PATH"
+```
+Edit your ~/.bash_profile to add ~/.linuxbrew/bin to your PATH:
+```shell
+echo 'export PATH="$HOME/.linuxbrew/bin:$PATH"' >>~/.bashrc
+```
+Update bashrc:
+```shell
+source .bashrc
+```
+You're done! Try installing a package:
+```shell
+brew install hello
+```
+Use brew doctor to troubleshoot common issues.
+
+Install Git:
+```shell
+brew install git 
+```
+error: cant get curl
+
+install curl:
+
+edit in brew:    (needet ones)
+```shell
+export HOMEBREW_EDITOR=nano
+```
+or other editor (you decide)
+
+change url:
+```shell
+brew edit curl
+```
+paste under url: "http://dl.uxnr.de/mirror/curl/curl-7.54.0.tar.bz2"
+
+close and save editor 
+
+install curl:
+```shell
+brew install curl
+```
+contiue install git 
+```shell
+brew install git
+```
+#Error: Failed to download resource "expat"
+
+change url:
+```shell
+brew edit expat
+```
+paste under url: "ftp://ftp.netbsd.org/pub/pkgsrc/distfiles/expat-2.2.0.tar.bz2"
+```shell
+brew install expat 
+```
+continue install git 
+#error cand finde git
+new url: http://ftp.mirrorservice.org/sites/distfiles.macports.org/git/git-2.12.2.tar.xz
+
+certificat fix (antonio):
+```shell
+scp capella:/tmp/*pem .linuxbrew/etc/openssl/
+```
+#Error: Failed to download resource "git--man"
+new url: https://ftp.osuosl.org/pub/blfs/conglomeration/git/git-manpages-2.12.2.tar.xz
+
+
+# Install pyenv 
+We will use pyenv to have multiple versions of python. Check [here](http://akbaribrahim.com/managing-multiple-python-versions-with-pyenv/):
+
+```shell
+brew install pyenv
+```
+
+Add to your .bash_profile:
+
+```shell
+vim ~/.bash_profile
+```
+```shell
+if which pyenv > /dev/null; then eval "$(pyenv init -)"; fi
+```
+
+List all python versions availaible to download:
+```shell
+pyenv install -l
+```
+
+We will install miniconda2-latest and miniconda3-latest:
+```shell
+pyenv install miniconda2-latest
+pyenv install miniconda3-latest
+```
+
+List versions installed for our user:
+```shell
+pyenv versions
+```
+
+Define a global version of python for our user:
+```shell
+pyenv global miniconda2-latest
+```
+
+To install R first we need to tap the science repo:
+
+```shell
+brew tap homebrew/science
+```
+Then we can install R:
+
+```shell
+brew install R --without-x11
+```
+
 
 # gcc problems:
 If you encounter a problem with the very old version of gcc and related software on servers without sudo access.
