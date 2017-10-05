@@ -36,7 +36,7 @@ run configuration:
 ```shell
 $PWD/../gcc-your.versio/configure --prefix=$HOME/GCC-your.version --enable-languages=c,c++,fortran,go
 ```
-if you have problems with the multi-lib rerun with flags on (64bit or)
+if you have problems with the multi-lib rerun with flags on (64bit)
  ```shell 
 gcc-your.versio/configure --disable-multilib
 
