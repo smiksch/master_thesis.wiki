@@ -6,7 +6,7 @@ rsync -z -P -r --bwlimit=3000 for_assembly/ /bioinf/transfer/smiksch/
 # check size of a directory:
 
 ```shell
-du -hs big_ass_directory/
+du -hs ./big/ass/directory/
 ```
 but be careful! This command loads the directory partially in your shell, meaning if it is to big it takes forever(especially if you have a lot of recursive directories in there) and can also cause problems(stuck shell) 
  
