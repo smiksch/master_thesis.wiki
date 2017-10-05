@@ -12,7 +12,7 @@ first download the gcc version you like (advice: the newes might not be the best
 
 use to unpack in your /home/user:
 ```shell
-tar xvf
+tar xvf gcc-your.version.tar.gz
 ```
 
 go into gcc dir:
