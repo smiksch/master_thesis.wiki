@@ -3,7 +3,13 @@
 ```shell
 rsync -z -P -r --bwlimit=3000 for_assembly/ /bioinf/transfer/smiksch/
 ```
+# check size of a directory:
 
+```shell
+du -hs big_ass_directory/
+```
+but be careful! This command loads the directory partially in your shell, meaning if it is to big it takes forever(especially if you have a lot of recursive directories in there) and can also cause problems(stuck shell) 
+ 
 # Passwordless ssh 
 
 To avoid entering the password every time you connect to a new MPI machine you can do the following:
@@ -194,3 +200,23 @@ install:
 ```shell
 make install
 ```
+
+# running stuff in the background:
+especially if you us clients for remote logins (like thinlink) you should start remote bash-windows that work on the server to avoid your commands to stop if your terminal is shout down.
+
+## use screen(i know it's the noob version but works easy and well):
+
+start a new terminal:
+```shell
+screen -S my_new_bash
+```
+
+now you can use it like an normal shell.
+ 
+use ctr+A+D to exit this terminal 
+
+re-log with:
+```shell
+screen -r my_new_bash
+```
+
