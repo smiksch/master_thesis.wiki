@@ -8,7 +8,6 @@ rsync -z -P -r --bwlimit=3000 for_assembly/ /bioinf/transfer/smiksch/
 If you encounter a problem with the very old version of gcc and related software on servers without sudo access.
 
 first download the gcc version you like (advice: the newes might not be the best):
- https://github.com/gcc-mirror/gcc/releases
 
  https://ftp.gnu.org/gnu/gcc/
 
