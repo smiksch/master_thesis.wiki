@@ -36,6 +36,10 @@ installing software on linux server:
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Linuxbrew/install/master/install)"
 PATH="$HOME/.linuxbrew/bin:$PATH"
 ```
+```shell 
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/uninstall)"
+```
+
 Edit your ~/.bash_profile to add ~/.linuxbrew/bin to your PATH:
 ```shell
 echo 'export PATH="$HOME/.linuxbrew/bin:$PATH"' >>~/.bashrc
