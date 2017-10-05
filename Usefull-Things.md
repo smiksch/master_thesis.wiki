@@ -36,7 +36,11 @@ run configuration:
 ```shell
 $PWD/../gcc-your.versio/configure --prefix=$HOME/GCC-your.version --enable-languages=c,c++,fortran,go
 ```
-if you have problems with the multi-lib rerun with flags on ```shell gcc-your.versio/configure```
+if you have problems with the multi-lib rerun with flags on (64bit or)
+ ```shell 
+gcc-your.versio/configure --disable-multilib
+
+```
 
 run the make file:
 ```shell
