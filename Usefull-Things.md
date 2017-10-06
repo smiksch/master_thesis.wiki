@@ -72,7 +72,7 @@ change url:
 ```shell
 brew edit curl
 ```
-paste under url: "http://dl.uxnr.de/mirror/curl/curl-7.54.0.tar.bz2"
+paste under url: "https://curl.haxx.se/download/curl-7.56.0.tar.bz2"
 
 close and save editor 
 
