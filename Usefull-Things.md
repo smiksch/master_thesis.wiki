@@ -84,6 +84,9 @@ contiue install git
 ```shell
 brew install git
 ```
+
+new url for git if needed: http://ftp.riken.jp/Linux/kernel.org/software/scm/git/git-2.14.2.tar.xz
+
 #Error: Failed to download resource "expat"
 
 change url:
