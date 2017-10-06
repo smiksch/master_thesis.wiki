@@ -156,9 +156,9 @@ brew install R --without-x11
 
 
 # gcc problems:
-If you encounter a problem with the very old version of gcc and related software on servers without sudo access.
+If you encounter a problem with the very old version of gcc and related software on servers without sudo access. Make sure before you do this that there is no linuxbrew installed, and it's not in your PATH.
 
-first download the gcc version you like (advice: the newes might not be the best):
+first download the gcc version you like (advice: the newes might not be the best. 5.3 works):
 
  https://ftp.gnu.org/gnu/gcc/
 
@@ -194,7 +194,7 @@ gcc-your.versio/configure --disable-multilib
 
 ```
 
-run the make file:
+run the make file(this step takes a while):
 ```shell
 make -j your.cores
 ```
@@ -204,6 +204,26 @@ install:
 ```shell
 make install
 ```
+
+then open your bash profile and add:
+```shell
+export PATH="$HOME/.GCC-5.3.0/bin:$PATH"
+```
+
+update bash:
+```shell
+source .my_bash
+```
+
+try out gcc:
+```shell
+gcc -v
+```
+
+This should show your new version and not the old.
+
+If you want to use linuxbrew with the new gcc add to .linuxbrew/bin/ softlinks of gcc, g++ and c++ (do this before you add linuxbrew to your path)
+
 
 # running stuff in the background:
 especially if you us clients for remote logins (like thinlink) you should start remote bash-windows that work on the server to avoid your commands to stop if your terminal is shout down.
