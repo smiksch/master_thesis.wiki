@@ -4,3 +4,4 @@
 - [[Metagenom Quality controle]]
 - [[Assembly]]
 - [[Mapping]]
+- [[Binning]]
