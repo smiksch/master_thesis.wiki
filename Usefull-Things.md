@@ -271,8 +271,9 @@ They can also be in the bin of linuxbrew, if this is in your path it will be abl
 3: Make sure programs are executable with ```shell chmod 755```.(needed for FastTree and diamond)
 
 4: Make sure the programs are called the right why(metawatt is not using the standard name for the executable). If not "rename the with soft linking" (FastTree and USearch normally need this)
-List of MetaWatt's names:
 
+List of MetaWatt's names:
+```shell
 Metawatt [INFO|1:05:28] prodigal -h 
 Metawatt [INFO|1:05:28] diamond -h 
 Metawatt [INFO|1:05:28] hmmscan -h 
@@ -285,3 +286,4 @@ Metawatt [INFO|1:05:28] aragorn -h
 Metawatt [INFO|1:05:28] mafft -h 
 Metawatt [INFO|1:05:28] FastTreeMP -h 
 Metawatt [INFO|1:05:28] usearch 
+```
