@@ -268,7 +268,7 @@ export PATH="/home/smiksch/Sebastian/tools:$PATH"
 ```
 They can also be in the bin of linuxbrew, if this is in your path it will be able to call them. 
 
-3: Make sure programs are executable with ```shell chmod 755```.(needed for FastTree and diamond)
+3: Make sure programs are executable with ``` chmod 755```.(needed for FastTree and diamond)
 
 4: Make sure the programs are called the right why(metawatt is not using the standard name for the executable). If not "rename the with soft linking" (FastTree and USearch normally need this)
 
