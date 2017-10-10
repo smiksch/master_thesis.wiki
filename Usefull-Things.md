@@ -252,4 +252,36 @@ re-log with:
 ```shell
 screen -r my_new_bash
 ```
+## MetaWatt
 
+### nice things you don't find in the documentation:
+
+1: you need diamond v0.7.3 or less to run MetaWatt (it calls diamond with ```shell diamond -h``` what is not supported be new versions)
+
+2: you need to put the dependencies in the PATH(example, need to be modified for your sorting):
+```shell
+#for MetaWat
+export PATH="/bioinf/software/bbmap/bbmap-35.14:$PATH"
+export PATH="/bioinf/software/mafft/mafft-7.221/bin:$PATH"
+export PATH="/home/smiksch/Sebastian/tools/FastTree:$PATH"
+export PATH="/home/smiksch/Sebastian/tools:$PATH"
+```
+They can also be in the bin of linuxbrew, if this is in your path it will be able to call them. 
+
+3: Make sure programs are executable with ```shell chmod 755```.(needed for FastTree and diamond)
+
+4: Make sure the programs are called the right why(metawatt is not using the standard name for the executable). If not "rename the with soft linking" (FastTree and USearch normally need this)
+List of MetaWatt's names:
+
+Metawatt [INFO|1:05:28] prodigal -h 
+Metawatt [INFO|1:05:28] diamond -h 
+Metawatt [INFO|1:05:28] hmmscan -h 
+Metawatt [INFO|1:05:28] hmmbuild -h 
+Metawatt [INFO|1:05:28] hmmpress -h 
+Metawatt [INFO|1:05:28] hmmalign -h 
+Metawatt [INFO|1:05:28] nhmmer -h 
+Metawatt [INFO|1:05:28] bbmap.sh -h 
+Metawatt [INFO|1:05:28] aragorn -h 
+Metawatt [INFO|1:05:28] mafft -h 
+Metawatt [INFO|1:05:28] FastTreeMP -h 
+Metawatt [INFO|1:05:28] usearch 
