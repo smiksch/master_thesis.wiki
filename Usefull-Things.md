@@ -1,7 +1,7 @@
 # copy:
-
+-z needs pigz
 ```shell
-rsync -z -P -r --bwlimit=3000 for_assembly/ /bioinf/transfer/smiksch/
+rsync -zPr --bwlimit=5000 stuff/to/copy /target/lokation
 ```
 # check size of a directory:
 
