@@ -60,3 +60,146 @@ N Rate:                   8.9577%          128176         1.7944%            521
 Total time:             111.762 seconds.
 _________________________________
 ```
+
+## Dataset:
+
+mapping with bbmap:
+```shell
+bbmap.sh ref=/scratch/smiksch/assembly_out/idba_ud_out_C/contig.fa  in=/scratch/smiksch/for_assembly/2745_C_run424_run428_GCATGAAC_S12_S7_L001_L002_R1_2_interleaved.fasta out=mapping_out_C nodisk threads=60
+```
+
+### A
+```shell
+   ------------------   Results   ------------------
+
+Genome:                 1
+Key Length:             13
+Max Indel:              16000
+Minimum Score Ratio:    0.56
+Mapping Mode:           normal
+Reads Used:             20768934        (5103130487 bases)
+
+Mapping:                213.346 seconds.
+Reads/sec:              97348.55
+kBases/sec:             23919.49
+
+
+Read 1 data:            pct reads       num reads       pct bases          num bases
+
+mapped:                  17.7012%         3676351        17.7149%          904012656
+unambiguous:             17.4030%         3614408        17.4168%          888801489
+ambiguous:                0.2982%           61943         0.2981%           15211167
+low-Q discards:           0.0000%               0         0.0000%                  0
+
+perfect best site:        3.5052%          728000         3.5087%          179051643
+semiperfect site:         4.0140%          833666         4.0183%          205061406
+
+Match Rate:                   NA               NA        92.7933%          847090102
+Error Rate:              64.9576%         2844079         5.6804%           51855334
+Sub Rate:                64.6271%         2829609         4.2334%           38645377
+Del Rate:                 6.0095%          263117         0.9712%            8865828
+Ins Rate:                 7.4104%          324453         0.4759%            4344129
+N Rate:                   7.8653%          344373         1.5263%           13933048
+```
+
+### B
+```shell
+   ------------------   Results   ------------------
+
+Genome:                 1
+Key Length:             13
+Max Indel:              16000
+Minimum Score Ratio:    0.56
+Mapping Mode:           normal
+Reads Used:             25685338        (6310204575 bases)
+
+Mapping:                250.377 seconds.
+Reads/sec:              102586.74
+kBases/sec:             25202.83
+
+
+Read 1 data:            pct reads       num reads       pct bases          num bases
+
+mapped:                  16.3498%         4199498        16.3628%         1032523574
+unambiguous:             16.0062%         4111255        16.0194%         1010854749
+ambiguous:                0.3436%           88243         0.3434%           21668825
+low-Q discards:           0.0000%               0         0.0000%                  0
+
+perfect best site:        3.1525%          809728         3.1558%          199136260
+semiperfect site:         3.6648%          941329         3.6691%          231524688
+
+Match Rate:                   NA               NA        92.6088%          965706191
+Error Rate:              64.5150%         3259954         5.7934%           60412910
+Sub Rate:                64.1538%         3241703         4.2497%           44315404
+Del Rate:                 6.4565%          326249         0.9836%           10256279
+Ins Rate:                 8.1416%          411396         0.5602%            5841227
+N Rate:                   8.1145%          410028         1.5977%           16660752
+```
+
+### C
+```shell
+  ------------------   Results   ------------------
+
+Genome:                 1
+Key Length:             13
+Max Indel:              16000
+Minimum Score Ratio:    0.56
+Mapping Mode:           normal
+Reads Used:             30515560        (7518914550 bases)
+
+Mapping:                272.392 seconds.
+Reads/sec:              112028.21
+kBases/sec:             27603.31
+
+
+Read 1 data:            pct reads       num reads       pct bases          num bases
+
+mapped:                  14.6642%         4474858        14.6740%         1103324481
+unambiguous:             14.2398%         4345350        14.2499%         1071437373
+ambiguous:                0.4244%          129508         0.4241%           31887108
+low-Q discards:           0.0000%               0         0.0000%                  0
+
+perfect best site:        2.8597%          872652         2.8624%          215224852
+semiperfect site:         3.3311%         1016507         3.3347%          250730549
+
+Match Rate:                   NA               NA        92.6734%         1031585989
+Error Rate:              63.9852%         3461599         5.7428%           63925235
+Sub Rate:                63.6212%         3441906         4.3285%           48181913
+Del Rate:                 5.8034%          313964         0.8820%            9817469
+Ins Rate:                 7.4998%          405737         0.5324%            5925853
+N Rate:                   8.1190%          439236         1.5839%           17630726
+```
+
+### D
+```shell
+   ------------------   Results   ------------------
+
+Genome:                 1
+Key Length:             13
+Max Indel:              16000
+Minimum Score Ratio:    0.56
+Mapping Mode:           normal
+Reads Used:             31935618        (7886319899 bases)
+
+Mapping:                325.266 seconds.
+Reads/sec:              98182.94
+kBases/sec:             24245.72
+
+
+Read 1 data:            pct reads       num reads       pct bases          num bases
+
+mapped:                  15.2344%         4865214        15.2429%         1202102678
+unambiguous:             14.7565%         4712592        14.7652%         1164429523
+ambiguous:                0.4779%          152622         0.4777%           37673155
+low-Q discards:           0.0000%               0         0.0000%                  0
+
+perfect best site:        2.8909%          923216         2.8934%          228181254
+semiperfect site:         3.3657%         1074855         3.3689%          265683080
+
+Match Rate:                   NA               NA        92.3608%         1123156308
+Error Rate:              64.3686%         3794172         6.0935%           74100479
+Sub Rate:                64.0177%         3773493         4.3782%           53241603
+Del Rate:                 6.7820%          399762         1.1472%           13950360
+Ins Rate:                 8.3751%          493668         0.5681%            6908516
+N Rate:                   7.9612%          469267         1.5457%           18796251
+```
