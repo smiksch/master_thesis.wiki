@@ -65,7 +65,7 @@ _________________________________
 
 mapping with bbmap:
 ```shell
-bbmap.sh ref=/scratch/smiksch/assembly_out/idba_ud_out_C/contig.fa  in=/scratch/smiksch/for_assembly/2745_C_run424_run428_GCATGAAC_S12_S7_L001_L002_R1_2_interleaved.fasta out=mapping_out_C nodisk threads=60
+bbmap.sh ref=/scratch/smiksch/assembly_out/idba_ud_out_X/contig.fa  in=/scratch/smiksch/for_assembly/2745_X_reads.fasta out=mapping_out_X nodisk threads=60
 ```
 
 ### A
