@@ -5,4 +5,4 @@
 - [[Assembly]]
 - [[Mapping]]
 - [[Binning]]
-    *[[Brude force binning and reassembly]]
+    -[[Brude force binning and reassembly]]
