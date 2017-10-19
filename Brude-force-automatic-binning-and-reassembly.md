@@ -69,4 +69,25 @@ this will be run on our server with:
 time automated_binning_and_re_assembly.sh
 ```
 
-
+needs directory structure like:
+```shell
+Thu Oct 19 14:51:52 CEST 2017
+/scratch/smiksch/auto_protokol_for_bins
+smiksch@bigmem-4:
+$ -> ll
+total 8
+-rwxr-xr-x 1 smiksch marmic 2282 Oct 19 14:29 automated_binning_and_re_assembly.sh
+drwxr-xr-x 2 smiksch marmic    2 Oct 19 11:56 bin1
+drwxr-xr-x 2 smiksch marmic    2 Oct 19 10:45 bin2
+drwxr-xr-x 2 smiksch marmic    2 Oct 19 10:45 bin3
+drwxr-xr-x 2 smiksch marmic    6 Oct 19 11:46 contigs1
+drwxr-xr-x 2 smiksch marmic    2 Oct 19 10:46 contigs2
+drwxr-xr-x 2 smiksch marmic    2 Oct 19 10:46 contigs3
+drwxr-xr-x 2 smiksch marmic    2 Oct 19 10:45 map1
+drwxr-xr-x 2 smiksch marmic    2 Oct 19 10:45 map2
+drwxr-xr-x 2 smiksch marmic    2 Oct 19 10:45 map3
+drwxr-xr-x 2 smiksch marmic    7 Oct 19 14:52 reads1
+drwxr-xr-x 2 smiksch marmic    2 Oct 19 10:47 reads2
+drwxr-xr-x 2 smiksch marmic    2 Oct 19 10:47 reads3
+_________________________________
+```
