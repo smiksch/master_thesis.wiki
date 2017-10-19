@@ -64,3 +64,9 @@ done
 echo "i am donen with binning and reassembly"
 ```
 
+this will be run on our server with:
+```shell
+time automated_binning_and_re_assembly.sh
+```
+
+
