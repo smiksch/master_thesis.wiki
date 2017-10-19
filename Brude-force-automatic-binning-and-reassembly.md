@@ -14,7 +14,7 @@ for file in contigs1/*.fasta ; do
 done
 
 #for masppaing step 1
-for file in bin1/*.fa do
+for file in bin1/*.fa ; do
         read1=$(echo $file | cut -d"/" -f2 | cut -d"." -f1 )
         read_out=$(echo $file | cut -d"/" -f2 | cut -d"." -f1,2 )
         bbmap.sh ref=$file  in=./reads1/${read1}.fasta outm=./reads2/${read_out}.fasta nodisk threads=50
@@ -22,7 +22,7 @@ for file in bin1/*.fa do
 done
 
 #assembly step 2
-for reads2/*.fasta do
+for reads2/*.fasta ; do
         contig2=$(echo $file | cut -d"/" -f2 )
         /bioinf/software/idba/idba-1.1.1/bin/idba_ud --mink 21 --maxk 187 --step 10 --seed_kmer 55 --min_contig 500 --num_threads 50 -l $file -o ./contigs2/$contig2
         rsync -zPr --bwlimit=5000 ./contigs2/$contig2/contig.fa ./contigs2/${contig2}.fasta
@@ -38,7 +38,7 @@ for file in contigs2/*.fasta ; do
 done
 
 #for mapping step 2
-for file in bin2/*.fa do
+for file in bin2/*.fa ; do
         read2=$(echo $file | cut -d"/" -f2 | cut -d"." -f1,2 )
         read_out2=$(echo $file | cut -d"/" -f2 | cut -d"." -f1,2,3 )
         bbmap.sh ref=$file  in=./reads2/${read1}.fasta outm=./reads3/${read_out}.fasta nodisk threads=50
@@ -46,7 +46,7 @@ for file in bin2/*.fa do
 done
 
 #assembly step 3
-for reads3/*.fasta do
+for reads3/*.fasta ; do
         contig4=$(echo $file | cut -d"/" -f2 )
         /bioinf/software/idba/idba-1.1.1/bin/idba_ud --mink 21 --maxk 187 --step 10 --seed_kmer 55 --min_contig 500 --num_threads 50 -l $file -o ./contigs3/$contig4
         rsync -zPr --bwlimit=5000 ./contigs3/$contig4/contig.fa ./contigs3/${contig4}.fasta
