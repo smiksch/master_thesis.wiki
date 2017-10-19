@@ -22,7 +22,7 @@ for file in bin1/*.fa ; do
 done
 
 #assembly step 2
-for reads2/*.fasta ; do
+for file in reads2/*.fasta ; do
         contig2=$(echo $file | cut -d"/" -f2 )
         /bioinf/software/idba/idba-1.1.1/bin/idba_ud --mink 21 --maxk 187 --step 10 --seed_kmer 55 --min_contig 500 --num_threads 50 -l $file -o ./contigs2/$contig2
         rsync -zPr --bwlimit=5000 ./contigs2/$contig2/contig.fa ./contigs2/${contig2}.fasta
@@ -46,7 +46,7 @@ for file in bin2/*.fa ; do
 done
 
 #assembly step 3
-for reads3/*.fasta ; do
+for file in reads3/*.fasta ; do
         contig4=$(echo $file | cut -d"/" -f2 )
         /bioinf/software/idba/idba-1.1.1/bin/idba_ud --mink 21 --maxk 187 --step 10 --seed_kmer 55 --min_contig 500 --num_threads 50 -l $file -o ./contigs3/$contig4
         rsync -zPr --bwlimit=5000 ./contigs3/$contig4/contig.fa ./contigs3/${contig4}.fasta
