@@ -41,3 +41,45 @@ run metabat:
   idba_ud_A_bin.1      N/A (0)           -1        12882           1         11776   746    175    75    33    77        8.59            8.00               0.39
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 ```
+
+#Anvio
+anvio data inport and profiling:
+
+```shell
+ anvi-profile -i ../bam_files/mapping_out_A_corected_init.bam -c anvio_contigA_database.db --min-contig-length 1000 --output-dir ./march_0.5-2cm/ --sample-name metagenom_A_march_0_5_2cm
+Auxiliary Data .....................: Found: anvio_contigA_database.h5 (v. 1)
+Contigs DB .........................: Initialized: anvio_contigA_database.db (v. 8)
+
+WARNING
+=====================================
+Amino acid linkmer frequencies will not be characterized for this profile.
+
+anvio ..............................: 2.1.0
+profiler_version ...................: 17
+sample_id ..........................: metagenom_A_march_0_5_2cm
+profile_db .........................: /scratch/smiksch/anvio/march_0.5-2cm/PROFILE.db
+contigs_db .........................: True
+contigs_db_hash ....................: 4c588ebc
+cmd_line ...........................: /usr/local/bin/anvi-profile -i ../bam_files/mapping_out_A_corected_init.bam -c anvio_contigA_database.db --min-contig-length 1000 --output-dir ./march_0.5-2cm/ --sample-name metagenom_A_march_0_5_2cm
+merged .............................: False
+blank ..............................: False
+split_length .......................: 20,000
+min_contig_length ..................: 1,000
+min_mean_coverage ..................: 0
+clustering_performed ...............: False
+min_coverage_for_variability .......: 10
+skip_SNV_profiling .................: False
+profile_AA_frequencies .............: False
+report_variability_full ............: False
+gene_coverages_computed ............: 1
+input_bam ..........................: ../bam_files/mapping_out_A_corected_init.bam
+output_dir .........................: /scratch/smiksch/anvio/march_0.5-2cm
+total_reads_mapped .................: 3,676,351
+num_contigs ........................: 141,589
+num_contigs_after_M ................: 60,837
+num_splits .........................: 60,837
+total_length .......................: 104,088,727
+split_coverage_values ..............: stored in /scratch/smiksch/anvio/march_0.5-2cm/AUXILIARY-DATA.h5
+runinfo ............................: /scratch/smiksch/anvio/march_0.5-2cm/RUNINFO.cp
+_________________________________
+```
