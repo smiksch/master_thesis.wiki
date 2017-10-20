@@ -8,35 +8,35 @@
 
 echo "lests start binning"
 #binning step 1
-#for file in contigs1/*.fasta ; do
-#       contig1=$(echo $file | cut -d"/" -f2 | cut -d"." -f1)
-#       metabat -i $file -o ./bin1/${contig1} -m 1500 -t 50 --seed 1
-#       echo "binning" ${contig1} "is done"
-#done
+for file in contigs1/*.fasta ; do
+       contig1=$(echo $file | cut -d"/" -f2 | cut -d"." -f1)
+       metabat -i $file -o ./bin1/${contig1} -m 1500 -t 50 --seed 1
+       echo "binning" ${contig1} "is done"
+done
 
 #for masppaing step 1
-#for file in bin1/*.fa ; do
-#       read1=$(echo $file | cut -d"/" -f2 | cut -d"." -f1 )
-#       read_out=$(echo $file | cut -d"/" -f2 | cut -d"." -f1,2 )
-#       bbmap.sh ref=$file  in=./reads1/${read1}.fasta outm=./reads2/${read_out}.fasta nodisk threads=50
-#       echo "mapping" $file "is done"
-#done
+for file in bin1/*.fa ; do
+       read1=$(echo $file | cut -d"/" -f2 | cut -d"." -f1 )
+       read_out=$(echo $file | cut -d"/" -f2 | cut -d"." -f1,2 )
+       bbmap.sh ref=$file  in=./reads1/${read1}.fasta outm=./reads2/${read_out}.fasta nodisk threads=50
+       echo "mapping" $file "is done"
+done
 
 #assembly step 2
-#for file in reads2/*.fasta ; do
-#       contig2=$(echo $file | cut -d"/" -f2 )
-#       /bioinf/software/idba/idba-1.1.1/bin/idba_ud --mink 21 --maxk 187 --step 10 --seed_kmer 55 --min_contig 500 --num_threads 50 -l $file -o ./contigs2/$contig2
-#       rsync -zPr --bwlimit=5000 ./contigs2/$contig2/contig.fa ./contigs2/${contig2}.fasta
-#       rm -r ./contigs2/$contig2/
-#       echo "assembly" $contig2 "is done"
-#done
+for file in reads2/*.fasta ; do
+       contig2=$(echo $file | cut -d"/" -f2 )
+       /bioinf/software/idba/idba-1.1.1/bin/idba_ud --mink 21 --maxk 187 --step 10 --seed_kmer 55 --min_contig 500 --num_threads 50 -l $file -o ./contigs2/$contig2
+       rsync -zPr --bwlimit=5000 ./contigs2/$contig2/contig.fa ./contigs2/${contig2}.fasta
+       rm -r ./contigs2/$contig2/
+       echo "assembly" $contig2 "is done"
+done
 
 #binning step 2
-#for file in contigs2/*.fasta ; do
-#        contig3=$(echo $file | cut -d"/" -f2 | cut -d"." -f1,2)
-#        metabat -i $file -o ./bin2/${contig3} -m 1500 -t 50 --seed 1
-#        echo "binning" ${contig3} "is done"
-#done
+for file in contigs2/*.fasta ; do
+        contig3=$(echo $file | cut -d"/" -f2 | cut -d"." -f1,2)
+        metabat -i $file -o ./bin2/${contig3} -m 1500 -t 50 --seed 1
+        echo "binning" ${contig3} "is done"
+done
 
 #for mapping step 2
 for file in bin2/*.fa ; do
