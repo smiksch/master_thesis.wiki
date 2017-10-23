@@ -108,3 +108,25 @@ merged test for idba_ud:
 ```shell
 /bioinf/software/idba/idba-1.1.1/bin/idba_ud --mink 21 --maxk 187 --step 10 --seed_kmer 55 --min_contig 500 --num_threads 30 -l for_assembly/2745_A_run424_TGGTGTCA_S10_L001_L002_R1_2_interleaved.fasta -o assembly_out/idba_ud_out_A/
 ```
+
+# testing for crossassembly mith masch
+
+mash distance:
+```shell 
+2745_A_run424           2745_A_run424           0               0               400/400
+2745_B_run424           2745_A_run424           0.0909306       1.03481e-55     32/400
+2745_C_run424_run428    2745_A_run424           0.0801107       3.50182e-74     41/400
+2745_D_run424_run428    2745_A_run424           0.0952864       3.39587e-48     29/400
+2745_A_run424           2745_B_run424           0.0909306       1.03481e-55     32/400
+2745_B_run424           2745_B_run424           0               0               400/400
+2745_C_run424_run428    2745_B_run424           0.0909306       5.12211e-53     32/400
+2745_D_run424_run428    2745_B_run424           0.0895754       8.99273e-55     33/400
+2745_A_run424           2745_C_run424_run428    0.0801107       3.50182e-74     41/400
+2745_B_run424           2745_C_run424_run428    0.0909306       5.12211e-53     32/400
+2745_C_run424_run428    2745_C_run424_run428    0               0               400/400
+2745_D_run424_run428    2745_C_run424_run428    0.0937829       1.85959e-47     30/400
+2745_A_run424           2745_D_run424_run428    0.0952864       3.39587e-48     29/400
+2745_B_run424           2745_D_run424_run428    0.0895754       8.99273e-55     33/400
+2745_C_run424_run428    2745_D_run424_run428    0.0937829       1.85959e-47     30/400
+2745_D_run424_run428    2745_D_run424_run428    0               0               400/400
+```
