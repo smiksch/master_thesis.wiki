@@ -203,3 +203,8 @@ Del Rate:                 6.7820%          399762         1.1472%           1395
 Ins Rate:                 8.3751%          493668         0.5681%            6908516
 N Rate:                   7.9612%          469267         1.5457%           18796251
 ```
+
+getting something out of .sam file from bbmap
+```shell
+/bioinf/software/bbmap/bbmap-35.14/pileup.sh in=mapping_out_A.sam out=depth_bbmap.txt hist=hist_bbmap_A.txt
+```
