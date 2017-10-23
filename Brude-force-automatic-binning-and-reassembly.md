@@ -97,7 +97,7 @@ _________________________________
 # Version 2.0 
 
 ```shell
-`#!/bin/bash
+#!/bin/bash
 
 #needs contigs of first assembly and reads of that in contig1 and read1
 
