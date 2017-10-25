@@ -1,3 +1,5 @@
+[[copy]]
+
 # copy:
 -z needs pigz
 ```shell
