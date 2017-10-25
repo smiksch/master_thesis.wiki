@@ -1,5 +1,3 @@
-[[Usefull Things copy:]]
-
 # copy:
 -z needs pigz
 ```shell
