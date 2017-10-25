@@ -287,3 +287,11 @@ Metawatt [INFO|1:05:28] mafft -h
 Metawatt [INFO|1:05:28] FastTreeMP -h 
 Metawatt [INFO|1:05:28] usearch 
 ```
+
+## make a protocol of long scripts
+
+get the entire shell written in a .txt: 
+```shell
+script log.txt
+```
+
