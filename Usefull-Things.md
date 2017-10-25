@@ -1,4 +1,4 @@
-[[copy:]]
+[copy:]
 
 # copy:
 -z needs pigz
