@@ -6,3 +6,4 @@
 - [[Mapping]]
 - [[Binning]]
     - [[Brude force automatic binning and reassembly]]
+- [[CheckM]]
