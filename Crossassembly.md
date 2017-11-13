@@ -237,3 +237,10 @@ N Rate:          	  7.9973% 	   844619 	  1.5157% 	    33707974
 
 Total time:     	884.795 seconds.
 ```
+
+to get the needed .bam files:
+
+```shell
+samtools view -bSh1 -@ 40 map_X_on_crossassembly.sam | samtools sort -m 100G -@ 40 -o map_X_on_crossassembly_sorted.bam
+samtools index -@ 40 map_X_on_crossassembly_sorted.bam
+```
